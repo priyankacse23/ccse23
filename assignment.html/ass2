@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+ <html lang="en">
+
+ <head>
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Assignment 2</title>
+
+</head>
+ <body>
+
+
+
+<header style="text-align: center;">
+
+
+<h1>Welcome to Global Daily News </h1>
+</header>
+
+
+
+<hr style="height: 4px solid black;">
+</nav>
+
+
+<br>
+
+
+<hr style="height: 4px solid black;">
+
+
+
+<div id="world">
+
+
+<h2>World News</h2>
+
+
+<p>Today's top headline: Global leaaders meet to discuss climate change initiatives</p>
+
+
+<img src="https://www.newscaststudio.com/wp-content/uploads/2021/08/abc-new-bug-wnn.jpg" alt="
+
+<p><a href="https://www.ABC.com" target="_blank">Read more on ABC </a></P>
+
+
+<br>
+
+
+<nav style="text-align: center;">
+
+
+<a href="#world"> World | </a>
+
+
+<a href="#sports">Sports | </a>
+
+
+
+<a href="#entertainment">Entertainment | </a>
+
+
+<a href="#podcast">Podcast | </a>
+
+
+<a href="#contact">Contact</a>
